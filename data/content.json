@@ -1,0 +1,853 @@
+{
+  "meta": {
+    "title": "英音100个日常词 · Modern RP",
+    "subtitle": "100 个高频日常词，10 大发音难点逐个攻破",
+    "totalDays": 100,
+    "wordsPerEpisode": 10,
+    "accentDefault": "uk",
+    "audioCredit": "发音音频来源：YouTube @English with Lucy",
+    "appAudioNote": "App 内单词发音建议用浏览器 TTS（英音）；原片音频仅用于视频，并署名 English with Lucy。商用需另行取得授权。"
+  },
+  "episodes": [
+    {
+      "ep": 1,
+      "skin": "orange",
+      "title": "弱读音 · Schwa /ə/",
+      "focus": "词尾 -er 弱读，英音不卷舌",
+      "hook": "weather、driver、offer——词尾 -er 别再「儿化」！英音根本不卷舌，读成轻轻一个「呃」。10 个词带你戒掉卷舌音。",
+      "explanation": "绿色 /r/ = 连读音：词尾 -er 后紧跟元音时才发出 r（如 shopper asked、driver to）。",
+      "shadow": {
+        "en": "The weather was awful so the shopper asked the taxi driver to take her to the pub for a lager. While she was having a natter on the phone, the room suddenly grew quieter and some people began to whisper about the heavy snow shower that was forecast.",
+        "cn": "天气糟透了，购物者让出租车司机送她去酒吧喝杯啤酒；她正在电话里闲聊，房间突然安静下来，有人开始低声议论预报里那场大雪。"
+      },
+      "words": [
+        {
+          "day": 1,
+          "word": "weather",
+          "ipa": "/ˈweðə/",
+          "cn": "天气",
+          "note": "重读 wea"
+        },
+        {
+          "day": 2,
+          "word": "shower",
+          "ipa": "/ˈʃaʊə/",
+          "cn": "淋浴；阵雨",
+          "note": "重读 show"
+        },
+        {
+          "day": 3,
+          "word": "shopper",
+          "ipa": "/ˈʃɒpə/",
+          "cn": "购物者",
+          "note": "重读 shop"
+        },
+        {
+          "day": 4,
+          "word": "driver",
+          "ipa": "/ˈdraɪvə/",
+          "cn": "司机",
+          "note": "重读 dri"
+        },
+        {
+          "day": 5,
+          "word": "lager",
+          "ipa": "/ˈlɑːɡə/",
+          "cn": "拉格啤酒",
+          "note": "重读 la"
+        },
+        {
+          "day": 6,
+          "word": "natter",
+          "ipa": "/ˈnatə/",
+          "cn": "闲聊",
+          "note": "重读 nat"
+        },
+        {
+          "day": 7,
+          "word": "quieter",
+          "ipa": "/ˈkwaɪətə/",
+          "cn": "更安静",
+          "note": "重读 qui"
+        },
+        {
+          "day": 8,
+          "word": "whisper",
+          "ipa": "/ˈwɪspə/",
+          "cn": "低语",
+          "note": "重读 whis"
+        },
+        {
+          "day": 9,
+          "word": "deliver",
+          "ipa": "/dɪˈlɪvə/",
+          "cn": "递送",
+          "note": "重读 li"
+        },
+        {
+          "day": 10,
+          "word": "offer",
+          "ipa": "/ˈɒfə/",
+          "cn": "提供；报价",
+          "note": "重读 of"
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "skin": "blue",
+      "title": "短元音 · /ɒ/",
+      "focus": "短促靠后圆唇的「哦」，别张大嘴",
+      "hook": "stop 不是「思达普」！hospital 里的 o，英音读短促的 /ɒ/，不是张大嘴的「啊」。10 个词纠正你的「大嘴 o」。",
+      "explanation": "目标 /ɒ/ = 短促、靠后、圆唇的「哦」，别拖成美音的长「啊」。",
+      "shadow": {
+        "en": "In October, she had the opportunity to fix the broken clock, but said it was impossible without the right knowledge. Instead, she stopped and offered her apologies.",
+        "cn": "十月里，她有机会修好那台坏钟，却说没有对的知识根本不可能；于是她停下来，道了歉。"
+      },
+      "words": [
+        {
+          "day": 11,
+          "word": "often",
+          "ipa": "/ˈɒf(ə)n/",
+          "cn": "经常",
+          "note": "重读 of；t 可发可不发"
+        },
+        {
+          "day": 12,
+          "word": "October",
+          "ipa": "/ɒkˈtəʊbə/",
+          "cn": "十月",
+          "note": "重读 to"
+        },
+        {
+          "day": 13,
+          "word": "opportunity",
+          "ipa": "/ˌɒpəˈtjuːnəti/",
+          "cn": "机会",
+          "note": "重读 tu"
+        },
+        {
+          "day": 14,
+          "word": "want",
+          "ipa": "/wɒnt/",
+          "cn": "想要",
+          "note": ""
+        },
+        {
+          "day": 15,
+          "word": "stop",
+          "ipa": "/stɒp/",
+          "cn": "停止",
+          "note": ""
+        },
+        {
+          "day": 16,
+          "word": "clock",
+          "ipa": "/klɒk/",
+          "cn": "时钟",
+          "note": ""
+        },
+        {
+          "day": 17,
+          "word": "knowledge",
+          "ipa": "/ˈnɒlɪdʒ/",
+          "cn": "知识",
+          "note": "重读 know"
+        },
+        {
+          "day": 18,
+          "word": "hospital",
+          "ipa": "/ˈhɒspɪtl/",
+          "cn": "医院",
+          "note": "重读 hos"
+        },
+        {
+          "day": 19,
+          "word": "impossible",
+          "ipa": "/ɪmˈpɒsəbl/",
+          "cn": "不可能的",
+          "note": "重读 pos"
+        },
+        {
+          "day": 20,
+          "word": "apology",
+          "ipa": "/əˈpɒlədʒi/",
+          "cn": "道歉",
+          "note": "重读 pol"
+        }
+      ]
+    },
+    {
+      "ep": 3,
+      "skin": "green",
+      "title": "声门塞音 · 吞音 t",
+      "focus": "口语里 t 被「吞」掉（喉塞替换）",
+      "hook": "water 读成「我-er」？中间的 t 被英国人「吞」掉了！football、Scotland……10 个吞音 t 的词，学会秒变英伦腔。",
+      "explanation": "吞音 t 多见于轻松、口语化的语速；正式场合可以正常发 t。绿色 (t) = 口语里被喉塞替换的位置。",
+      "shadow": {
+        "en": "Unfortunately, the flight was hot, but I might make it to the football game.",
+        "cn": "不巧，航班上很热，不过我也许能赶上那场足球赛。"
+      },
+      "words": [
+        {
+          "day": 21,
+          "word": "but",
+          "ipa": "/bʌt/",
+          "cn": "但是",
+          "note": "词尾 t→吞音"
+        },
+        {
+          "day": 22,
+          "word": "about",
+          "ipa": "/əˈbaʊt/",
+          "cn": "关于",
+          "note": "重读 bout"
+        },
+        {
+          "day": 23,
+          "word": "football",
+          "ipa": "/ˈfʊtbɔːl/",
+          "cn": "足球",
+          "note": "foot 后 t→吞音"
+        },
+        {
+          "day": 24,
+          "word": "Scotland",
+          "ipa": "/ˈskɒtlənd/",
+          "cn": "苏格兰",
+          "note": "t 在 l 前→吞音"
+        },
+        {
+          "day": 25,
+          "word": "hot",
+          "ipa": "/hɒt/",
+          "cn": "热的",
+          "note": ""
+        },
+        {
+          "day": 26,
+          "word": "backpack",
+          "ipa": "/ˈbækpæk/",
+          "cn": "背包",
+          "note": "ck 处可加喉塞"
+        },
+        {
+          "day": 27,
+          "word": "seat belt",
+          "ipa": "/ˈsiːt belt/",
+          "cn": "安全带",
+          "note": "两处 t 均可吞"
+        },
+        {
+          "day": 28,
+          "word": "unfortunately",
+          "ipa": "/ʌnˈfɔːtʃənətli/",
+          "cn": "不幸地",
+          "note": "重读 for"
+        },
+        {
+          "day": 29,
+          "word": "flight",
+          "ipa": "/flaɪt/",
+          "cn": "航班",
+          "note": ""
+        },
+        {
+          "day": 30,
+          "word": "might",
+          "ipa": "/maɪt/",
+          "cn": "可能",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "ep": 4,
+      "skin": "orange",
+      "title": "Yoo / Choo / Joo 辨音",
+      "focus": "/uː/ 前加轻 y；t/d 连成「丘/啾」",
+      "hook": "Tuesday 读「图斯day」还是「丘斯day」？英音是「丘」！student、due 前面都藏了个「y」，漏了就不英伦。",
+      "explanation": "英音在 /uː/ 前常加一个轻轻的「y」(/j/)；t/d 撞上它会连成「丘 /tʃ/」「啾 /dʒ/」。美音常省掉这个 y。",
+      "shadow": {
+        "en": "The enthusiastic student waited for the next tube, feeling a bit stupid in his Halloween costume. He'd heard on the news of possible delays due to upgrade works, but felt a duty to keep a positive attitude.",
+        "cn": "那名热情的学生等着下一班地铁，穿着万圣节服装觉得有点傻；他从新闻里听说升级施工可能延误，但仍觉得有责任保持积极的态度。"
+      },
+      "words": [
+        {
+          "day": 31,
+          "word": "tube",
+          "ipa": "/tjuːb/",
+          "cn": "管子；地铁",
+          "note": "tu→「丘」"
+        },
+        {
+          "day": 32,
+          "word": "stupid",
+          "ipa": "/ˈstjuːpɪd/",
+          "cn": "愚蠢的",
+          "note": "重读 stu"
+        },
+        {
+          "day": 33,
+          "word": "student",
+          "ipa": "/ˈstjuːdnt/",
+          "cn": "学生",
+          "note": "重读 stu"
+        },
+        {
+          "day": 34,
+          "word": "due",
+          "ipa": "/dʒuː/",
+          "cn": "预期的；到期的",
+          "note": "du→「啾」"
+        },
+        {
+          "day": 35,
+          "word": "duty",
+          "ipa": "/ˈdʒuːti/",
+          "cn": "责任；职责",
+          "note": "重读 du"
+        },
+        {
+          "day": 36,
+          "word": "news",
+          "ipa": "/njuːz/",
+          "cn": "新闻",
+          "note": "ew→「优」"
+        },
+        {
+          "day": 37,
+          "word": "enthusiastic",
+          "ipa": "/ɪnˌθjuːziˈæstɪk/",
+          "cn": "热情的",
+          "note": "重读 as"
+        },
+        {
+          "day": 38,
+          "word": "assume",
+          "ipa": "/əˈsjuːm/",
+          "cn": "假定",
+          "note": "重读 sume"
+        },
+        {
+          "day": 39,
+          "word": "costume",
+          "ipa": "/ˈkɒstjuːm/",
+          "cn": "服装",
+          "note": "重读 cos"
+        },
+        {
+          "day": 40,
+          "word": "attitude",
+          "ipa": "/ˈætɪtjuːd/",
+          "cn": "态度",
+          "note": "重读 at"
+        }
+      ]
+    },
+    {
+      "ep": 5,
+      "skin": "blue",
+      "title": "双元音 · /əʊ/",
+      "focus": "先「呃」再「欧」，双唇收圆",
+      "hook": "go、no、photo 的 o，美音「欧」，英音先「呃」再「欧」——/əʊ/。10 个词练对这个「双拐弯」。",
+      "explanation": "/əʊ/ 起点是「呃 /ə/」，滑向「乌 /ʊ/」，结尾双唇轻轻收圆——不是单纯的美音「欧」。",
+      "shadow": {
+        "en": "Although she usually enjoyed working remotely, I suppose the winter shadows and snow made her feel more alone.",
+        "cn": "虽然她平时挺喜欢远程办公，但我想冬天的阴影和大雪还是让她觉得更孤单了。"
+      },
+      "words": [
+        {
+          "day": 41,
+          "word": "snow",
+          "ipa": "/snəʊ/",
+          "cn": "雪",
+          "note": ""
+        },
+        {
+          "day": 42,
+          "word": "hope",
+          "ipa": "/həʊp/",
+          "cn": "希望",
+          "note": ""
+        },
+        {
+          "day": 43,
+          "word": "gross",
+          "ipa": "/ɡrəʊs/",
+          "cn": "恶心的；总的",
+          "note": ""
+        },
+        {
+          "day": 44,
+          "word": "photo",
+          "ipa": "/ˈfəʊtəʊ/",
+          "cn": "照片",
+          "note": "重读 pho"
+        },
+        {
+          "day": 45,
+          "word": "alone",
+          "ipa": "/əˈləʊn/",
+          "cn": "独自",
+          "note": "重读 lone"
+        },
+        {
+          "day": 46,
+          "word": "suppose",
+          "ipa": "/səˈpəʊz/",
+          "cn": "猜想；假设",
+          "note": "重读 pose"
+        },
+        {
+          "day": 47,
+          "word": "remote",
+          "ipa": "/rɪˈməʊt/",
+          "cn": "遥远；遥控器",
+          "note": "重读 mote"
+        },
+        {
+          "day": 48,
+          "word": "shadow",
+          "ipa": "/ˈʃædəʊ/",
+          "cn": "影子",
+          "note": "重读 sha"
+        },
+        {
+          "day": 49,
+          "word": "borrow",
+          "ipa": "/ˈbɒrəʊ/",
+          "cn": "借(入)",
+          "note": "重读 bor"
+        },
+        {
+          "day": 50,
+          "word": "although",
+          "ipa": "/ɔːlˈðəʊ/",
+          "cn": "虽然",
+          "note": "重读 though"
+        }
+      ]
+    },
+    {
+      "ep": 6,
+      "skin": "green",
+      "title": "长元音 · /ɑː/",
+      "focus": "又长又靠后的「啊」",
+      "hook": "can't、bath、nasty——这个又长又靠后的「啊」(/ɑː/)是英音的灵魂！读成短 a 就露馅了。",
+      "explanation": "/ɑː/ 又长又靠后；英格兰北部和美音常把这些词读成短 /æ/（如 bath、laugh）。",
+      "shadow": {
+        "en": "It was not by chance that they mastered the task quickly. She laughed; in contrast, it was mastered after carefully examining answers and examples.",
+        "cn": "他们能这么快掌握任务并非偶然；她笑了——相比之下，这是在仔细研究答案和例子之后才掌握的。"
+      },
+      "words": [
+        {
+          "day": 51,
+          "word": "task",
+          "ipa": "/tɑːsk/",
+          "cn": "任务",
+          "note": ""
+        },
+        {
+          "day": 52,
+          "word": "laugh",
+          "ipa": "/lɑːf/",
+          "cn": "笑",
+          "note": ""
+        },
+        {
+          "day": 53,
+          "word": "after",
+          "ipa": "/ˈɑːftə/",
+          "cn": "在…之后",
+          "note": "重读 af"
+        },
+        {
+          "day": 54,
+          "word": "nasty",
+          "ipa": "/ˈnɑːsti/",
+          "cn": "讨厌的",
+          "note": "重读 nas"
+        },
+        {
+          "day": 55,
+          "word": "chance",
+          "ipa": "/tʃɑːns/",
+          "cn": "机会",
+          "note": ""
+        },
+        {
+          "day": 56,
+          "word": "answer",
+          "ipa": "/ˈɑːnsə/",
+          "cn": "回答",
+          "note": "重读 an"
+        },
+        {
+          "day": 57,
+          "word": "example",
+          "ipa": "/ɪɡˈzɑːmpl/",
+          "cn": "例子",
+          "note": "重读 am"
+        },
+        {
+          "day": 58,
+          "word": "advantage",
+          "ipa": "/ədˈvɑːntɪdʒ/",
+          "cn": "优势",
+          "note": "重读 van"
+        },
+        {
+          "day": 59,
+          "word": "master",
+          "ipa": "/ˈmɑːstə/",
+          "cn": "掌握；大师",
+          "note": "重读 mas"
+        },
+        {
+          "day": 60,
+          "word": "contrast",
+          "ipa": "/ˈkɒntrɑːst/",
+          "cn": "对比",
+          "note": "名词重读 con"
+        }
+      ]
+    },
+    {
+      "ep": 7,
+      "skin": "orange",
+      "title": "音节省略 · Elision",
+      "focus": "快语中被「吃掉」的音节",
+      "hook": "comfortable 别一个字一个字念！英国人把 library 中间直接「吃」掉。10 个偷懒词，跟读秒变地道。",
+      "explanation": "蓝色 = 在快语中被「吃掉」的音节/字母。不是任何时候都省，只是英音口语里常省，尤其语速快时。",
+      "shadow": {
+        "en": "The library is between the secondary school and the police station, opposite the Indian restaurant. Perhaps they'll have a section on ordinary medicine.",
+        "cn": "图书馆在中学和警察局之间，印度餐厅对面；也许他们会有一区是卖普通药品的。"
+      },
+      "words": [
+        {
+          "day": 61,
+          "word": "ordinary",
+          "ipa": "/ˈɔːdnri/",
+          "cn": "普通的",
+          "note": "4→3 音节，省 i"
+        },
+        {
+          "day": 62,
+          "word": "perhaps",
+          "ipa": "/pəˈhæps/ → /præps/",
+          "cn": "也许",
+          "note": "口语可省成 præps"
+        },
+        {
+          "day": 63,
+          "word": "restaurant",
+          "ipa": "/ˈrestrɒnt/",
+          "cn": "餐厅",
+          "note": "省 au"
+        },
+        {
+          "day": 64,
+          "word": "library",
+          "ipa": "/ˈlaɪbri/",
+          "cn": "图书馆",
+          "note": "省中间 a"
+        },
+        {
+          "day": 65,
+          "word": "secretary",
+          "ipa": "/ˈsekrətri/",
+          "cn": "秘书",
+          "note": "省 a"
+        },
+        {
+          "day": 66,
+          "word": "secondary",
+          "ipa": "/ˈsekəndri/",
+          "cn": "中学；次要的",
+          "note": "省 a"
+        },
+        {
+          "day": 67,
+          "word": "police",
+          "ipa": "/pəˈliːs/ → /pliːs/",
+          "cn": "警察",
+          "note": "快语可省 o"
+        },
+        {
+          "day": 68,
+          "word": "medicine",
+          "ipa": "/ˈmedsn/",
+          "cn": "药",
+          "note": "省 i"
+        },
+        {
+          "day": 69,
+          "word": "cemetery",
+          "ipa": "/ˈsemətri/",
+          "cn": "墓地",
+          "note": "省 e"
+        },
+        {
+          "day": 70,
+          "word": "category",
+          "ipa": "/ˈkætəɡri/",
+          "cn": "类别",
+          "note": "省 o"
+        }
+      ]
+    },
+    {
+      "ep": 8,
+      "skin": "blue",
+      "title": "高频易错词",
+      "focus": "哑音字母 / 易读错组合",
+      "hook": "receipt 的 p 不发音、Wednesday 第一个 d 是哑巴、queue 一长串只读「可优」……学十年还在错的词。",
+      "explanation": "蓝色 = 不发音或易读错的字母组合。",
+      "shadow": {
+        "en": "I found the receipt for the suit, biscuits and crisps I bought in the village, in a drawer in the kitchen. I went with a colleague to return them all on Wednesday, but we had to wait in a massive queue for half an hour.",
+        "cn": "我在厨房抽屉里找到了在村里买的西装、饼干和薯片的收据；周三我和同事一起去把它们全退了，却排了半小时长队。"
+      },
+      "words": [
+        {
+          "day": 71,
+          "word": "half",
+          "ipa": "/hɑːf/",
+          "cn": "一半",
+          "note": "l 不发音"
+        },
+        {
+          "day": 72,
+          "word": "receipt",
+          "ipa": "/rɪˈsiːt/",
+          "cn": "收据",
+          "note": "p 不发音"
+        },
+        {
+          "day": 73,
+          "word": "biscuit",
+          "ipa": "/ˈbɪskɪt/",
+          "cn": "饼干",
+          "note": "ui→/ɪ/"
+        },
+        {
+          "day": 74,
+          "word": "colleague",
+          "ipa": "/ˈkɒliːɡ/",
+          "cn": "同事",
+          "note": "ea→/iː/，ue 不发音"
+        },
+        {
+          "day": 75,
+          "word": "Wednesday",
+          "ipa": "/ˈwenzdeɪ/",
+          "cn": "星期三",
+          "note": "第一个 d 不发音"
+        },
+        {
+          "day": 76,
+          "word": "suit",
+          "ipa": "/suːt/",
+          "cn": "西装",
+          "note": "ui→/uː/"
+        },
+        {
+          "day": 77,
+          "word": "queue",
+          "ipa": "/kjuː/",
+          "cn": "队列",
+          "note": "只读「可优」"
+        },
+        {
+          "day": 78,
+          "word": "crisps",
+          "ipa": "/krɪsps/",
+          "cn": "薯片",
+          "note": "sps 连读别漏"
+        },
+        {
+          "day": 79,
+          "word": "village",
+          "ipa": "/ˈvɪlɪdʒ/",
+          "cn": "村庄",
+          "note": "age→/ɪdʒ/"
+        },
+        {
+          "day": 80,
+          "word": "drawer",
+          "ipa": "/drɔː/",
+          "cn": "抽屉",
+          "note": "发音同 draw，一个音节"
+        }
+      ]
+    },
+    {
+      "ep": 9,
+      "skin": "green",
+      "title": "俚语缩略词 · Slang",
+      "focus": "地道口语俚语（聊天用）",
+      "hook": "telly=电视、footy=足球、brekky=早餐、defo=必须的！英国人聊天有多「懒」？10 个俚语，听懂才算自己人。",
+      "explanation": "这些是地道口语俚语，正式写作/正式场合不用。cuppa = a cup of tea（一杯茶）。",
+      "shadow": {
+        "en": "I love watching the footy on the telly with a cuppa. My uni mates think I'm boring but they defo love it too.",
+        "cn": "我超爱端着一杯茶、看电视上的足球；我大学同学觉得我无聊，但他们其实也绝对爱看。"
+      },
+      "words": [
+        {
+          "day": 81,
+          "word": "hols",
+          "ipa": "/hɒlz/",
+          "cn": "假期",
+          "note": "= holidays"
+        },
+        {
+          "day": 82,
+          "word": "footy",
+          "ipa": "/ˈfʊti/",
+          "cn": "足球",
+          "note": "= football"
+        },
+        {
+          "day": 83,
+          "word": "copper",
+          "ipa": "/ˈkɒpə/",
+          "cn": "警察",
+          "note": "俚语；本义「铜」"
+        },
+        {
+          "day": 84,
+          "word": "loo",
+          "ipa": "/luː/",
+          "cn": "厕所",
+          "note": "= toilet"
+        },
+        {
+          "day": 85,
+          "word": "prezzie",
+          "ipa": "/ˈprezi/",
+          "cn": "礼物",
+          "note": "= present"
+        },
+        {
+          "day": 86,
+          "word": "telly",
+          "ipa": "/ˈteli/",
+          "cn": "电视",
+          "note": "= television"
+        },
+        {
+          "day": 87,
+          "word": "brekky",
+          "ipa": "/ˈbreki/",
+          "cn": "早餐",
+          "note": "= breakfast"
+        },
+        {
+          "day": 88,
+          "word": "uni",
+          "ipa": "/ˈjuːni/",
+          "cn": "大学",
+          "note": "= university"
+        },
+        {
+          "day": 89,
+          "word": "aggro",
+          "ipa": "/ˈæɡrəʊ/",
+          "cn": "麻烦；冲突",
+          "note": "= aggravation"
+        },
+        {
+          "day": 90,
+          "word": "defo",
+          "ipa": "/ˈdefəʊ/",
+          "cn": "当然",
+          "note": "= definitely"
+        }
+      ]
+    },
+    {
+      "ep": 10,
+      "skin": "orange",
+      "title": "英音 vs 美音",
+      "focus": "同词英美读音对比",
+      "hook": "route 读「入特」还是「绕特」？vase 是「花斯」还是「已斯」？同一个词英音美音差到认不出，10 组对比一次听明白。",
+      "explanation": "蓝色 = 英音/美音读音不同的字母。原片此节由美音老师 Joel 对照示范，二创时这部分对比音也保留。",
+      "shadow": {
+        "en": "En route to the film premiere, we discovered that our data had been shared and our privacy intruded upon. The inquiry concluded it was a hostile act.",
+        "cn": "在去电影首映的路上，我们发现自己的数据被共享、隐私被侵犯；调查认定这是一次敌意行为。"
+      },
+      "words": [
+        {
+          "day": 91,
+          "word": "route",
+          "ipa": "/ruːt/",
+          "cn": "路线",
+          "note": "美音 /raʊt/"
+        },
+        {
+          "day": 92,
+          "word": "vase",
+          "ipa": "/vɑːz/",
+          "cn": "花瓶",
+          "note": "美音 /veɪs/"
+        },
+        {
+          "day": 93,
+          "word": "privacy",
+          "ipa": "/ˈprɪvəsi/",
+          "cn": "隐私",
+          "note": "美音 /ˈpraɪvəsi/"
+        },
+        {
+          "day": 94,
+          "word": "data",
+          "ipa": "/ˈdeɪtə/",
+          "cn": "数据",
+          "note": "美音也作 /ˈdætə/"
+        },
+        {
+          "day": 95,
+          "word": "vitamin",
+          "ipa": "/ˈvɪtəmɪn/",
+          "cn": "维生素",
+          "note": "美音 /ˈvaɪtəmɪn/"
+        },
+        {
+          "day": 96,
+          "word": "leisure",
+          "ipa": "/ˈleʒə/",
+          "cn": "休闲",
+          "note": "美音 /ˈliːʒər/"
+        },
+        {
+          "day": 97,
+          "word": "yogurt",
+          "ipa": "/ˈjɒɡət/",
+          "cn": "酸奶",
+          "note": "美音 /ˈjoʊɡərt/"
+        },
+        {
+          "day": 98,
+          "word": "premiere",
+          "ipa": "/ˈpremɪeə/",
+          "cn": "首映",
+          "note": "美音 /prɪˈmɪr/"
+        },
+        {
+          "day": 99,
+          "word": "hostile",
+          "ipa": "/ˈhɒstaɪl/",
+          "cn": "敌对的",
+          "note": "美音 /ˈhɑːstl/"
+        },
+        {
+          "day": 100,
+          "word": "inquiry",
+          "ipa": "/ɪnˈkwaɪəri/",
+          "cn": "调查",
+          "note": "美音 /ˈɪnkwəri/"
+        }
+      ]
+    }
+  ]
+}
